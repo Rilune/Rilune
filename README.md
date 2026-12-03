@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there 💫
 
 I'm Rilune, an application development trainee based in Germany.
 
@@ -13,17 +13,8 @@ Right now i'm working on a learning project - Mystia's_IzakayaLager
 - Oshi no Ko & Overlord are my favorite anime
 - **Hobbies:** anime, games, tinkering with stuff
 
-<!--
-**Rilune/Rilune** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Rilune&theme=catppuccin_mocha&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+[[![](https://komarev.com/ghpvc/?username=Rilune&icon=2&color=11)](https://visitcount.itsvg.in)](https://count.getloli.com/@Rilune?theme=miku&padding=3&offset=0&align=top&scale=1&pixelated=1&darkmode=1)
