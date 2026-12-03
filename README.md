@@ -25,7 +25,7 @@ Right now i'm working on a learning project - Mystia's_IzakayaLager
 <sub>
     <p align="center">
         <i>
-            Visitors since 2025-01-01
+            Visitors since 3.12.2026
         </i>
     </p>
 </sub>
