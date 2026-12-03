@@ -4,7 +4,7 @@ I'm Rilune, an application development trainee based in Germany.
 
 I like calm systems, good routines, and things that just keep working.
 
-My main tech stack is Java, Maven and JUnit. My favorite tools are Obsidian, Claude Code and Linux on my ThinkPad.
+My main tech stack right now is Java, Maven and JUnit. My favorite tools are Obsidian, Claude Code and Linux on my ThinkPad.
 
 Right now i'm working on a learning project - Mystia's_IzakayaLager
 
